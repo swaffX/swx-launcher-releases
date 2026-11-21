@@ -16,11 +16,11 @@ To see how many people use the app, once a day a one-way hash of a random ID, th
 
 ## Bug reports
 
-Only sent when you press "Send": your note, version, page and Windows; if you choose, your Roblox name, recent logs and a screenshot. It goes to the SWX team's private Discord channel.
+Only sent when you press "Send": your note, version, page and Windows; if you choose, your Roblox name, recent logs and a screenshot. If a page crashes, you are asked; with "Report automatically" only the error text, version and page are sent. It goes to the SWX team's private Discord channel.
 
 ## Discord and the Studio plugin
 
-The "Playing" status talks to the Discord app on your computer and does not go online. The Studio plugin connects to the launcher only inside this computer (127.0.0.1) with a pairing key.
+The "Playing" status talks to the Discord app on your computer and does not go online. The Studio plugin connects to the launcher only inside this computer (127.0.0.1) with a pairing key. With server location on, only the Roblox server's address (not yours) is looked up on ipinfo.io to find its city.
 
 ## Updates and announcements
 
@@ -50,11 +50,11 @@ Kaç kişinin uygulamayı kullandığını görmek için günde bir kez rastgele
 
 ## Hata bildirimi
 
-Yalnız sen "Gönder"e basınca gider: yazdığın not, sürüm, sayfa, Windows; seçersen Roblox adın, son kayıtlar ve ekran görüntüsü. SWX ekibinin özel Discord kanalına düşer.
+Yalnız sen "Gönder"e basınca gider: yazdığın not, sürüm, sayfa, Windows; seçersen Roblox adın, son kayıtlar ve ekran görüntüsü. Bir sayfa çökerse sorar; "Kendiliğinden bildir" seçtiysen yalnız hata metni, sürüm ve sayfa gider. SWX ekibinin özel Discord kanalına düşer.
 
 ## Discord ve Studio eklentisi
 
-Discord'daki "Oynuyor" yazısı bilgisayarındaki Discord uygulamasıyla konuşur, internete çıkmaz. Studio eklentisi launcher'a yalnız bu bilgisayar içinden (127.0.0.1) ve bir eşleşme anahtarıyla bağlanır.
+Discord'daki "Oynuyor" yazısı bilgisayarındaki Discord uygulamasıyla konuşur, internete çıkmaz. Studio eklentisi launcher'a yalnız bu bilgisayar içinden (127.0.0.1) ve bir eşleşme anahtarıyla bağlanır. Sunucu konumu açıksa yalnız Roblox sunucusunun adresi (senin adresin değil) şehrini bulmak için ipinfo.io'ya sorulur.
 
 ## Güncelleme ve duyurular
 
