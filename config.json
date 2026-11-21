@@ -3,6 +3,6 @@
   "verified": [1171755677],
   "announcement": null,
   "links": { "donate": null },
-  "telemetry": { "endpoint": null },
+  "telemetry": { "endpoint": "https://swx-telemetry.swx-launcher.workers.dev" },
   "disabled": []
 }
