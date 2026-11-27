@@ -1,8 +1,15 @@
 {
   "version": 1,
-  "verified": [1171755677],
+  "verified": [
+    1171755677
+  ],
   "announcement": null,
-  "links": { "donate": null },
-  "telemetry": { "endpoint": "https://swx-telemetry.swx-launcher.workers.dev" },
+  "links": {
+    "donate": null,
+    "download": "https://apps.microsoft.com/detail/9NFS989GQSWN"
+  },
+  "telemetry": {
+    "endpoint": "https://swx-telemetry.swx-launcher.workers.dev"
+  },
   "disabled": []
 }

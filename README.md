@@ -5,12 +5,12 @@
 
 ## Download
 
-Get the latest installer: **[SWX-Launcher-Setup.exe](https://github.com/swaffX/swx-launcher-releases/releases/latest/download/SWX-Launcher-Setup.exe)**
+Get it from the Microsoft Store: **[SWX Launcher on Microsoft Store](https://apps.microsoft.com/detail/9NFS989GQSWN)**
 
-Run it, sign in, play. The launcher updates itself; when a new version is ready, "Restart and update" appears in the top bar.
+Install, sign in, play. Updates come through the Microsoft Store. Roblox must be installed to play.
 
 Requires Windows 10 or 11 (uses the built-in WebView2).
 
 ---
 
-This repository only hosts the installers and update files. The source code is private.
+This repository hosts update files for older installs. The source code is private.
