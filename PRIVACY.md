@@ -10,6 +10,11 @@ You sign in on Roblox's own page; your password never touches the launcher. The 
 
 Settings, favorites and recent games, your playtime, event reminders, time spent in Studio and your uploaded asset list stay on this computer only. If you save an Open Cloud key, it is encrypted with DPAPI too and only goes to apis.roblox.com.
 
+
+## Clips and microphone
+
+Clips are recorded only when you start a recording (F8) or turn on instant replay. They capture the Roblox window and Roblox's sound and are saved as video files in your Videos folder (or the folder you choose); they are never uploaded by the launcher. The microphone is off by default; if you turn it on in Settings → Recording, your voice is mixed into your own clips only and is not sent anywhere.
+
 ## Anonymous user count
 
 To see how many people use the app, once a day a one-way hash of a random ID, the version and the mode (launcher / Studio) are sent. No name, account or IP log is kept. You can turn it off in About.
@@ -43,6 +48,11 @@ Giriş Roblox'un kendi sayfasında yapılır, şifren launcher'a uğramaz. Oturu
 ## Bu bilgisayarda kalanlar
 
 Ayarlar, favori ve son oyunlar, oyun süren, etkinlik hatırlatmaların, Studio'da geçen süre ve yüklediğin asset listesi yalnız bu bilgisayarda durur. Open Cloud anahtarın varsa o da DPAPI ile şifrelenir ve yalnız apis.roblox.com'a gider.
+
+
+## Klipler ve mikrofon
+
+Klip yalnız sen kayıt başlatınca (F8) ya da anlık tekrarı açınca kaydedilir. Roblox penceresini ve Roblox'un sesini alır, video dosyası olarak Videolar klasörüne (ya da seçtiğin klasöre) kaydedilir; launcher klipleri hiçbir yere yüklemez. Mikrofon varsayılan kapalıdır; Ayarlar → Kayıt'tan açarsan sesin yalnız kendi kliplerine karışır, hiçbir yere gönderilmez.
 
 ## Anonim kullanıcı sayısı
 
